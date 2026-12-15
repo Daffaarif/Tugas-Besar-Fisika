@@ -1,6 +1,6 @@
 # Simulasi selip transmisi sabuk–puli
 
-Mulai dari folder `Hasil_Simulasi`. Berkas `laporan.pdf` sudah dikompilasi dari `laporan.tex` memakai kelas MDPI dari template dosen.
+Mulai dari folder `Hasil_Simulasi`. Berkas `laporan.pdf` sudah dikompilasi dari `laporan.tex`.
 
 ## Ulangi hasil
 
